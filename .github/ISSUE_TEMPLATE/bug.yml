@@ -1,0 +1,20 @@
+name: 不具合報告
+description: 画面の崩れや、Vimの操作で気づいた不具合を報告する
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ここに書いた内容は公開されます。個人情報、打鍵履歴、投稿の取り消し用の鍵は載せないでください。
+        投稿の削除依頼・通報やセキュリティに関するご連絡は [support@vimda.io](mailto:support@vimda.io) へお願いします。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 何が起きましたか？
+      description: 問題番号や画面名、どの操作で起きたかが分かれば、あわせてお書きください。
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 端末とブラウザ
+      placeholder: iPhone・Safari、Windows・Chrome など

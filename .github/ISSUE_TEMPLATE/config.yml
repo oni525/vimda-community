@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 投稿の削除依頼・通報、セキュリティに関する連絡
+    url: https://vimda.io/privacy/#contact
+    about: 公開せずにメールで連絡するには、こちらの問い合わせ先をご利用ください。
